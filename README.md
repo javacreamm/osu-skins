@@ -2,7 +2,7 @@
 
 skins that I main
 
-xishu,saraune jasniejszy slider and rafal are took from [thepro2k repo](https://github.com/thepro2k/maliszewski-osu-skins/blob/main/skin.md)
+xishu,saraune jasniejszy slider and rafal are took from [thepro2ks repo](https://github.com/thepro2k/maliszewski-osu-skins/blob/main/skin.md)
 
 last update 11/08/2026
 
